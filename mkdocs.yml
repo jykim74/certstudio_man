@@ -1,1 +1,67 @@
-site_name: My Docs
+site_name: CertStudio
+site_url: https://jykim74.github.io/certstudio_man/
+site_description: CertStudio manual for managing X.509 keys, certificates, CRLs and PKI services
+site_author: JayKim
+
+theme:
+  name: material
+  language: en
+  favicon: assets/CertStudio_64.png
+  logo: assets/CertStudio_64.png
+  custom_dir: overrides
+  palette:
+    primary: orange
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+
+  - User Guide:
+    - Main Window: guide/MAINWINDOW_EN.md
+    - Remote Database: guide/REMOTE_DB_DLG_EN.md
+
+    - Tools:
+      - New Keypair: guide/NEW_KEY_DLG_EN.md
+      - Make Request: guide/MAKE_REQ_DLG_EN.md
+      - Register User: guide/USER_DLG_EN.md
+      - Make Cert Profile: guide/MAKE_CERT_PROFILE_DLG_EN.md
+      - Make CRL Profile: guide/MAKE_CRL_PROFILE_DLG_EN.md
+      - Make Certificate: guide/MAKE_CERT_DLG_EN.md
+      - Make CRL: guide/MAKE_CRL_DLG_EN.md
+      - Revoke Certificate: guide/REVOKE_CERT_DLG_EN.md
+      - CA Manager: guide/CA_MAN_DLG_EN.md
+      - Profile Manager: guide/PROFILE_MAN_DLG_EN.md
+
+    - View:
+      - Certificate Information: guide/CERT_INFO_DLG_EN.md
+      - CSR Information: guide/CSR_INFO_DLG_EN.md
+      - CRL Information: guide/CRL_INFO_DLG_EN.md
+      - Private Key Information: guide/PRI_KEY_INFO_DLG_EN.md
+
+    - Data:
+      - Import Data: guide/IMPORT_DLG_EN.md
+      - Export Data: guide/EXPORT_DLG_EN.md
+      - Get Data from URI: guide/GET_URI_DLG_EN.md
+      - Publish to LDAP: guide/PUB_LDAP_DLG_EN.md
+      - Set Passwd: guide/SET_PASS_DLG_EN.md
+
+    - Service:
+      - TSP Service: guide/TSP_SERVICE_DLG_EN.md
+      - OCSP Service: guide/OCSP_SERVICE_DLG_EN.md
+      - CA Service: guide/CA_SERVICE_DLG_EN.md
+      - ACME Service: guide/ACME_SERVICE_DLG_EN.md
+
+    - Help:
+      - Settings: guide/SETTINGS_DLG_EN.md
+      - License Information: guide/LCN_INFO_DLG_EN.md
+
+# Copyright
+copyright: Copyright &copy; 2016 - 2026 <a href="mailto:jykim74@gmail.com">JayKim</a>, Maintained by the <a href="https://jykim74.github.io/wiki">JKLab</a>.
