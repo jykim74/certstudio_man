@@ -15,6 +15,11 @@ theme:
 plugins:
   - search
 
+extra:
+  analytics:
+    provider: google
+    property: G-0CZ22Q4WE1
+
 markdown_extensions:
   - admonition
   - tables
