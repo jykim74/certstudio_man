@@ -29,6 +29,14 @@ markdown_extensions:
 nav:
   - Home: index.md
 
+  - Getting Started: get_start.md
+  - Install:
+    - Windows Install: install_windows.md
+    - MacOS Install: install_macos.md
+    - Linux Install: install_linux.md
+
+  - License Features: license_features.md
+
   - User Guide:
     - Main Window: guide/MAINWINDOW_EN.md
     - Remote Database: guide/REMOTE_DB_DLG_EN.md
