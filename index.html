@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="CertStudio manual. Learn to create keys and CSRs, issue X.509 certificates and CRLs, and run OCSP, TSP, CMP, SCEP and ACME services step by step.">
+        <meta name="description" content="Explore CertMan, a desktop tool for managing X.509 certificates, key pairs, CSRs, CRLs, certificate profiles, and PKI services.">
       
       
         <meta name="author" content="JayKim">
@@ -16,7 +16,7 @@
       
       
       
-        <link rel="next" href="guide/MAINWINDOW_EN/">
+        <link rel="next" href="get_start/">
       
       
         
@@ -27,7 +27,7 @@
     
     
       
-        <title>CertStudio Manual: X.509 Certificate and PKI Tool - CertStudio</title>
+        <title>CertMan: X.509 Certificate and PKI Management - CertStudio</title>
       
     
     
@@ -96,7 +96,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#certstudio-manual" class="md-skip">
+        <a href="#certman" class="md-skip">
           Skip to content
         </a>
       
@@ -131,7 +131,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              CertStudio Manual: X.509 Certificate and PKI Tool
+              CertMan: X.509 Certificate and PKI Management
             
           </span>
         </div>
@@ -286,21 +286,71 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#start-here" class="md-nav__link">
+  <a href="#what-you-can-do" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Start here
+        What you can do
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What you can do">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#manage-pki-records" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manage PKI records
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#find-a-guide" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#create-keys-requests-certificates-and-crls" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Find a guide
+        Create keys, requests, certificates, and CRLs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exchange-and-protect-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exchange and protect data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#run-pki-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Run PKI services
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#suggested-getting-started-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Suggested getting-started workflow
       
     </span>
   </a>
@@ -321,6 +371,33 @@
   
   
   
+    <li class="md-nav__item">
+      <a href="get_start/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
     
     
     
@@ -330,10 +407,175 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
         
           
-          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Install
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Install
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="install_windows/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Windows Install
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="install_macos/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    MacOS Install
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="install_linux/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Linux Install
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="license_features/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    License Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="0">
             
   
   
@@ -351,8 +593,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2">
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -433,10 +675,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_3" >
         
           
-          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_3" id="__nav_5_3_label" tabindex="0">
             
   
   
@@ -454,8 +696,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_3">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_3">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -768,10 +1010,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_4" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_4" >
         
           
-          <label class="md-nav__link" for="__nav_2_4" id="__nav_2_4_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_4" id="__nav_5_4_label" tabindex="0">
             
   
   
@@ -789,8 +1031,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_4_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_4">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_4">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -935,10 +1177,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_5" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_5" >
         
           
-          <label class="md-nav__link" for="__nav_2_5" id="__nav_2_5_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_5" id="__nav_5_5_label" tabindex="0">
             
   
   
@@ -956,8 +1198,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_5_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_5">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_5">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1130,10 +1372,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_6" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_6" >
         
           
-          <label class="md-nav__link" for="__nav_2_6" id="__nav_2_6_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_6" id="__nav_5_6_label" tabindex="0">
             
   
   
@@ -1151,8 +1393,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_6_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_6">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_6">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1297,10 +1539,10 @@
       
         
         
-        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_7" >
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_5_7" >
         
           
-          <label class="md-nav__link" for="__nav_2_7" id="__nav_2_7_label" tabindex="0">
+          <label class="md-nav__link" for="__nav_5_7" id="__nav_5_7_label" tabindex="0">
             
   
   
@@ -1318,8 +1560,8 @@
             <span class="md-nav__icon md-icon"></span>
           </label>
         
-        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_7_label" aria-expanded="false">
-          <label class="md-nav__title" for="__nav_2_7">
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_5_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5_7">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1427,21 +1669,71 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#start-here" class="md-nav__link">
+  <a href="#what-you-can-do" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Start here
+        What you can do
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="What you can do">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#manage-pki-records" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manage PKI records
       
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#find-a-guide" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#create-keys-requests-certificates-and-crls" class="md-nav__link">
     <span class="md-ellipsis">
       
-        Find a guide
+        Create keys, requests, certificates, and CRLs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#exchange-and-protect-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Exchange and protect data
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#run-pki-services" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Run PKI services
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#suggested-getting-started-workflow" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Suggested getting-started workflow
       
     </span>
   </a>
@@ -1465,64 +1757,29 @@
 
 
 
-<h1 id="certstudio-manual">CertStudio Manual<a class="headerlink" href="#certstudio-manual" title="Permanent link">&para;</a></h1>
-<p>CertStudio is a desktop program for managing X.509 certificates. You can create keys, run your own certificate authority (CA), issue and revoke certificates, and run PKI services for testing.</p>
-<p><img alt="CertStudio main window" src="images/mainwindow.png" /></p>
-<h2 id="start-here">Start here<a class="headerlink" href="#start-here" title="Permanent link">&para;</a></h2>
+<h1 id="certman">CertMan<a class="headerlink" href="#certman" title="Permanent link">&para;</a></h1>
+<p>CertMan is a desktop application for managing X.509 certificates and related PKI data. It helps users generate and inspect key pairs, certificate signing requests (CSRs), certificates, and certificate revocation lists (CRLs), and organize those records in a database. It also includes tools for certificate profiles, revocation workflows, importing and exporting data, and running selected PKI services.</p>
+<p><img alt="CertMan main window" src="images/mainwindow.png" /></p>
+<h2 id="what-you-can-do">What you can do<a class="headerlink" href="#what-you-can-do" title="Permanent link">&para;</a></h2>
+<h3 id="manage-pki-records">Manage PKI records<a class="headerlink" href="#manage-pki-records" title="Permanent link">&para;</a></h3>
+<p>CertMan stores and organizes PKI information in a database. A typical workflow is to create or open a database, generate or import a key pair, define a certificate profile, create a CSR, and then issue, import, inspect, export, renew, or revoke certificates as needed. Certificate and CRL profiles let you configure the contents of generated artifacts for different use cases.</p>
+<p>The application includes record management for key pairs, requests, certificates, CRLs, users, signers, and related CA and profile information. It can also import data or retrieve data through supported URIs. Available record types and operations can depend on the installed edition.</p>
+<h3 id="create-keys-requests-certificates-and-crls">Create keys, requests, certificates, and CRLs<a class="headerlink" href="#create-keys-requests-certificates-and-crls" title="Permanent link">&para;</a></h3>
+<p>The <strong>Tools</strong> menu provides commands for generating key pairs, making certificate requests, registering users, creating certificate and CRL profiles, issuing certificates, creating CRLs, revoking certificates, and opening CA and profile managers. Supported cryptographic algorithms depend on the application build and license; the source includes RSA, ECDSA, DSA, EdDSA, SM2, ML-DSA, and SLH-DSA paths.</p>
+<h3 id="exchange-and-protect-data">Exchange and protect data<a class="headerlink" href="#exchange-and-protect-data" title="Permanent link">&para;</a></h3>
+<p>The <strong>Data</strong> menu includes import, retrieval from a URI, LDAP publishing, and private-key password tools. Some actions require a licensed edition. The application also supports integration settings for services such as LDAP, KMIP, OCSP, CMP, TSP, REG, and SCEP, depending on edition and configuration.</p>
+<h3 id="run-pki-services">Run PKI services<a class="headerlink" href="#run-pki-services" title="Permanent link">&para;</a></h3>
+<p>The <strong>Service</strong> menu contains TSP, OCSP, CA, and ACME service dialogs. These let an operator configure a listener, select the relevant signing or TLS certificates and keys, and start or stop the service. Service controls may be unavailable in the unlicensed edition. The separate <strong>Server</strong> menu provides additional server tools in editions that include them.</p>
+<h2 id="suggested-getting-started-workflow">Suggested getting-started workflow<a class="headerlink" href="#suggested-getting-started-workflow" title="Permanent link">&para;</a></h2>
 <ol>
-<li>Learn the <a href="guide/MAINWINDOW_EN/">main window</a>.</li>
-<li><a href="guide/NEW_KEY_DLG_EN/">Create a key pair</a>.</li>
-<li><a href="guide/MAKE_REQ_DLG_EN/">Create a certificate request (CSR)</a>.</li>
-<li><a href="guide/MAKE_CERT_DLG_EN/">Issue a certificate</a>.</li>
-<li><a href="guide/EXPORT_DLG_EN/">Export it to a file</a>.</li>
+<li>Install the package for your operating system and launch CertMan.</li>
+<li>Use <strong>File &gt; New</strong> to create a database, or <strong>File &gt; Open</strong> to open an existing one.</li>
+<li>Generate a key pair from <strong>Tools &gt; New keypair</strong>, or import an existing key and certificate.</li>
+<li>Create a certificate profile and make a CSR, or use an existing CA and profile to issue a certificate.</li>
+<li>Review the resulting records in the main window, then export or publish them as required.</li>
+<li>For a service workflow, configure its certificates, keys, profile, and listener in the appropriate <strong>Service</strong> dialog before starting it.</li>
 </ol>
-<h2 id="find-a-guide">Find a guide<a class="headerlink" href="#find-a-guide" title="Permanent link">&para;</a></h2>
-<table>
-<thead>
-<tr>
-<th>I want to</th>
-<th>Guide</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Set up what certificates contain</td>
-<td><a href="guide/MAKE_CERT_PROFILE_DLG_EN/">Make Certificate Profile</a></td>
-</tr>
-<tr>
-<td>Check a certificate</td>
-<td><a href="guide/CERT_INFO_DLG_EN/">Certificate Information</a></td>
-</tr>
-<tr>
-<td>Stop trust in a certificate</td>
-<td><a href="guide/REVOKE_CERT_DLG_EN/">Revoke Certificate</a> and <a href="guide/MAKE_CRL_DLG_EN/">Make CRL</a></td>
-</tr>
-<tr>
-<td>Import existing keys and certificates</td>
-<td><a href="guide/IMPORT_DLG_EN/">Import Data</a></td>
-</tr>
-<tr>
-<td>Protect private keys</td>
-<td><a href="guide/SET_PASS_DLG_EN/">Set Password</a></td>
-</tr>
-<tr>
-<td>Run a status server</td>
-<td><a href="guide/OCSP_SERVICE_DLG_EN/">OCSP Service</a></td>
-</tr>
-<tr>
-<td>Run a time-stamp server</td>
-<td><a href="guide/TSP_SERVICE_DLG_EN/">TSP Service</a></td>
-</tr>
-<tr>
-<td>Issue certificates over the network</td>
-<td><a href="guide/CA_SERVICE_DLG_EN/">CA Service</a> and <a href="guide/ACME_SERVICE_DLG_EN/">ACME Service</a></td>
-</tr>
-<tr>
-<td>Get or renew a license</td>
-<td><a href="guide/LCN_INFO_DLG_EN/">License Information</a></td>
-</tr>
-</tbody>
-</table>
+<p><a href="https://myhits.vercel.app"><img alt="certman" src="https://myhits.vercel.app/api/hit/https%3A%2F%2Fjykim74.github.io%2Fcertman_manual?color=yellow&amp;label=certman&amp;size=small" /></a></p>
 
 
 
