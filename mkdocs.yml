@@ -2,6 +2,7 @@ site_name: CertStudio
 site_url: https://jykim74.github.io/certstudio_man/
 site_description: CertStudio manual for managing X.509 keys, certificates, CRLs and PKI services
 site_author: JayKim
+use_directory_urls: false
 
 theme:
   name: material
