@@ -12,6 +12,12 @@ theme:
   custom_dir: overrides
   palette:
     primary: orange
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
 
 plugins:
   - search
